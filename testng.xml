@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/ALAN/OneDrive/Documentos/Java/cursoJava/E2E_OrangeHRM">
+        <classes>
+            <class name="TestEscenario.HappyPath">
+                <methods>
+                    <include name="login"/>
+                    <include name="pim"/>
+                    <include name="dashboard"/>
+                    <include name="admin"/>
+                    <include name="success"/>
+                    <include name="secondLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
